@@ -9,6 +9,27 @@
   "extensionList": {
     "extensions": [
       {
+        "name": "EroMe",
+        "packageName": "eu.kanade.tachiyomi.extension.hko.erome",
+        "resources": {
+          "apkUrl": "https://github.com/BlackHKO33/HKO-REPO/releases/download/c424bec/tachiyomi-hko.erome-v1.6.1-signed.apk",
+          "iconUrl": "https://raw.githubusercontent.com/BlackHKO33/HKO-REPO/main/core/src/main/res/mipmap-xhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/BlackHKO33/HKO-REPO/releases/download/c424bec/tachiyomi-hko.erome-v1.6.1.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106001",
+        "versionName": "1.6.1",
+        "contentWarning": "CONTENT_WARNING_NSFW",
+        "sources": [
+          {
+            "id": "913000000005",
+            "name": "EroMe",
+            "language": "es",
+            "homeUrl": "https://www.erome.com"
+          }
+        ]
+      },
+      {
         "name": "Melapelacomics",
         "packageName": "eu.kanade.tachiyomi.extension.hko.melapelacomics",
         "resources": {

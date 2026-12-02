@@ -1,4 +1,14 @@
 {
+  "eu.kanade.tachiyomi.extension.hko.erome": {
+    "apk": {
+      "name": "tachiyomi-hko.erome-v1.6.1-signed.apk",
+      "sha256": "36ebd06958f713e26c5e4691014a05419a7d7f350e22cf0075b70dba12d631f5"
+    },
+    "jar": {
+      "name": "tachiyomi-hko.erome-v1.6.1.jar",
+      "sha256": "76774768e128ddc7ff7b750c5cb859a26037bbf7e12ba80ac0b4b121367c69d9"
+    }
+  },
   "eu.kanade.tachiyomi.extension.hko.melapelacomics": {
     "apk": {
       "name": "tachiyomi-hko.melapelacomics-v1.6.5-signed.apk",
