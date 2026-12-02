@@ -6,7 +6,7 @@
     },
     "jar": {
       "name": "tachiyomi-hko.melapelacomics-v1.6.5.jar",
-      "sha256": "b1be4be44dbe7574dec762833a6a913d753cccb5fcea6ac660eae508f7d3ce14"
+      "sha256": "816b541b14d176022001a3abbe8a82563b2fd01ceb1f11bbd9350042afd2c2ed"
     }
   },
   "eu.kanade.tachiyomi.extension.hko.rule34": {
@@ -16,7 +16,7 @@
     },
     "jar": {
       "name": "tachiyomi-hko.rule34-v1.6.2.jar",
-      "sha256": "a8af1c0a1566853dc27e5aaa8aab72c414170815185fea32563ecdf95e4346f7"
+      "sha256": "85f64ecad1c9ef3d82aa54b562c6579447f7d99eb72f261800a1fe310d1a880a"
     }
   },
   "eu.kanade.tachiyomi.extension.hko.vcp": {
@@ -26,7 +26,7 @@
     },
     "jar": {
       "name": "tachiyomi-hko.vcp-v1.6.3.jar",
-      "sha256": "6800710869e5057ff3577da9eea1cef3fefd455c5f1346a2098f1d6695c6eb56"
+      "sha256": "a8d900bc7f87fe2f75111e2f11de4d5f52f4eca8c1186543bcf95632ba4eb7a0"
     }
   },
   "eu.kanade.tachiyomi.extension.hko.vmp": {
@@ -36,7 +36,7 @@
     },
     "jar": {
       "name": "tachiyomi-hko.vmp-v1.6.6.jar",
-      "sha256": "9408c34951aafbca842faf98d84c496e2465d3d0a0fa5d3d75fa80c4650226ca"
+      "sha256": "aed415514d8e93a711380feeb34853493ddbbaa4186fe11234d13b339046194e"
     }
   }
 }
