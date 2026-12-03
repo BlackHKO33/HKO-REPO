@@ -112,7 +112,27 @@
             "homeUrl": "https://vermangasporno.com"
           }
         ]
+      },
+      {
+        "name": "EroMe Videos",
+        "packageName": "hko.eromevideos",
+        "resources": {
+          "apkUrl": "https://github.com/BlackHKO33/HKO-REPO/releases/download/erome-videos-5648a602c390129040f417416ee53c750e295d09/hko.eromevideos-v1.0.0-signed.apk",
+          "iconUrl": "https://raw.githubusercontent.com/BlackHKO33/HKO-REPO/main/core/src/main/res/mipmap-xhdpi/ic_launcher.png"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "1",
+        "versionName": "1.0.0",
+        "contentWarning": "CONTENT_WARNING_NSFW",
+        "sources": [
+          {
+            "id": "913000000006",
+            "name": "EroMe Videos",
+            "language": "es",
+            "homeUrl": "https://www.erome.com"
+          }
+        ]
       }
     ]
   }
-}
+}\n
