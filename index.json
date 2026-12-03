@@ -117,7 +117,7 @@
         "name": "EroMe Videos",
         "packageName": "hko.eromevideos",
         "resources": {
-          "apkUrl": "https://github.com/BlackHKO33/HKO-REPO/releases/download/erome-videos-80bb61ab55302c2b937540210619723e6a80fa3a/hko.eromevideos-v1.0.1-signed.apk",
+          "apkUrl": "https://github.com/BlackHKO33/HKO-REPO/releases/download/erome-videos-dda5dac835c953e4d9e2a5770f570e6276cb6c8a/hko.eromevideos-v1.0.1-signed.apk",
           "iconUrl": "https://raw.githubusercontent.com/BlackHKO33/HKO-REPO/main/core/src/main/res/mipmap-xhdpi/ic_launcher.png"
         },
         "extensionLib": "1.6",
