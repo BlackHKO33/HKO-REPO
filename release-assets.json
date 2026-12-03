@@ -6,17 +6,17 @@
     },
     "jar": {
       "name": "tachiyomi-hko.erome-v1.6.1.jar",
-      "sha256": "8f36d9aba2030348f9e665e30d2b6e78cc5ce82e0315ba98fe479271d827df4d"
+      "sha256": "e71db64796b535cfab943c8948d5b03dd88f1cd90937aae58cb09ad133b05ec6"
     }
   },
   "eu.kanade.tachiyomi.extension.hko.eromevideos": {
     "apk": {
-      "name": "tachiyomi-hko.eromevideos-v1.6.1-signed.apk",
-      "sha256": "1acb3c53e99349731d13df37dd1b03130da8d62efe8ae1a764040ab5b00979b9"
+      "name": "tachiyomi-hko.eromevideos-v1.6.2-signed.apk",
+      "sha256": "61e1626306fc325ab22ab846b800bf3596d9efdc08167850362fc9fed67faaf5"
     },
     "jar": {
-      "name": "tachiyomi-hko.eromevideos-v1.6.1.jar",
-      "sha256": "e15889caf9cdd982cc3c5aaf9b7a9ea36b90519370856e28d855ef04553364a1"
+      "name": "tachiyomi-hko.eromevideos-v1.6.2.jar",
+      "sha256": "82fb096f637d1b007a286b4963643544a5b4bb0bfe22f115ce4fa1bd3ca47edf"
     }
   },
   "eu.kanade.tachiyomi.extension.hko.melapelacomics": {
@@ -26,7 +26,7 @@
     },
     "jar": {
       "name": "tachiyomi-hko.melapelacomics-v1.6.5.jar",
-      "sha256": "997007ae31e46e0f27b322269ff24c28141934f98de1e8419c4700ee970b615f"
+      "sha256": "6ddd7de6ee85abcd672082e6e0ba8519a3eb8612de2c969570b0fd1a1a3cdb8f"
     }
   },
   "eu.kanade.tachiyomi.extension.hko.rule34": {
@@ -36,7 +36,7 @@
     },
     "jar": {
       "name": "tachiyomi-hko.rule34-v1.6.2.jar",
-      "sha256": "32fe67c54f79f79aadaa3458cfac81539ac6ee3af495df75dd1adc446dde9ca7"
+      "sha256": "46493b0ab7dafaff3c35970ac906fa39ca0ba99152ea2f98ffb545b4a02da862"
     }
   },
   "eu.kanade.tachiyomi.extension.hko.vcp": {
@@ -46,7 +46,7 @@
     },
     "jar": {
       "name": "tachiyomi-hko.vcp-v1.6.3.jar",
-      "sha256": "1732134ddc515c8db8b33e2e35eeba0d1e7c6e1a3cebd46c78fe949e517d2c4b"
+      "sha256": "a1b619080acf8e0318833e5191d7d6729998deea7bf9bc33f400fc3179bdbb7d"
     }
   },
   "eu.kanade.tachiyomi.extension.hko.vmp": {
@@ -56,7 +56,7 @@
     },
     "jar": {
       "name": "tachiyomi-hko.vmp-v1.6.6.jar",
-      "sha256": "59afeabc5d7b3b8f51e95fe366a4b86b094c185381fe2b4ab0599b4871974223"
+      "sha256": "3fb05ea14a01234f073ff92f7f65f3933ac2ad7aaf1533d6bb3e81fa968e106e"
     }
   }
 }
