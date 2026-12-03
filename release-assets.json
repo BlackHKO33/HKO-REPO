@@ -6,7 +6,17 @@
     },
     "jar": {
       "name": "tachiyomi-hko.erome-v1.6.1.jar",
-      "sha256": "76774768e128ddc7ff7b750c5cb859a26037bbf7e12ba80ac0b4b121367c69d9"
+      "sha256": "7c8e662faef8dd8ceef972b59e2c3c9b48c5720cfdd14c1e5af57265c618e393"
+    }
+  },
+  "eu.kanade.tachiyomi.extension.hko.eromevideos": {
+    "apk": {
+      "name": "tachiyomi-hko.eromevideos-v1.6.1-signed.apk",
+      "sha256": "1acb3c53e99349731d13df37dd1b03130da8d62efe8ae1a764040ab5b00979b9"
+    },
+    "jar": {
+      "name": "tachiyomi-hko.eromevideos-v1.6.1.jar",
+      "sha256": "e15889caf9cdd982cc3c5aaf9b7a9ea36b90519370856e28d855ef04553364a1"
     }
   },
   "eu.kanade.tachiyomi.extension.hko.melapelacomics": {
@@ -16,7 +26,7 @@
     },
     "jar": {
       "name": "tachiyomi-hko.melapelacomics-v1.6.5.jar",
-      "sha256": "816b541b14d176022001a3abbe8a82563b2fd01ceb1f11bbd9350042afd2c2ed"
+      "sha256": "65da396a7aa0d61d2b0dab4abd907f86640450ef2b8beec3bd509314446ccf2f"
     }
   },
   "eu.kanade.tachiyomi.extension.hko.rule34": {
@@ -26,7 +36,7 @@
     },
     "jar": {
       "name": "tachiyomi-hko.rule34-v1.6.2.jar",
-      "sha256": "85f64ecad1c9ef3d82aa54b562c6579447f7d99eb72f261800a1fe310d1a880a"
+      "sha256": "d5baec31c6bedaf5a9d7dc350a6638a9d02a11f5cbafdee3ea12f4f5ba8370b1"
     }
   },
   "eu.kanade.tachiyomi.extension.hko.vcp": {
@@ -36,7 +46,7 @@
     },
     "jar": {
       "name": "tachiyomi-hko.vcp-v1.6.3.jar",
-      "sha256": "445fa390853438a9334178d9093c956f3eecb4cafb480e88daa61ade7891c23c"
+      "sha256": "fb83285c2f198868849696b426002ac948dd9f020cface8df7481db0d07ece9b"
     }
   },
   "eu.kanade.tachiyomi.extension.hko.vmp": {
@@ -46,7 +56,7 @@
     },
     "jar": {
       "name": "tachiyomi-hko.vmp-v1.6.6.jar",
-      "sha256": "aed415514d8e93a711380feeb34853493ddbbaa4186fe11234d13b339046194e"
+      "sha256": "daea25db44e400f8a392e808225420fadf757a88cd9ad6312a061fa6ad291854"
     }
   }
 }
