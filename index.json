@@ -33,13 +33,13 @@
         "name": "EroMe Videos",
         "packageName": "eu.kanade.tachiyomi.extension.hko.eromevideos",
         "resources": {
-          "apkUrl": "https://github.com/BlackHKO33/HKO-REPO/releases/download/53488cb/tachiyomi-hko.eromevideos-v1.6.2-signed.apk",
+          "apkUrl": "https://github.com/BlackHKO33/HKO-REPO/releases/download/6c95eed/tachiyomi-hko.eromevideos-v1.6.3-signed.apk",
           "iconUrl": "https://raw.githubusercontent.com/BlackHKO33/HKO-REPO/main/core/src/main/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/BlackHKO33/HKO-REPO/releases/download/53488cb/tachiyomi-hko.eromevideos-v1.6.2.jar"
+          "jarUrl": "https://github.com/BlackHKO33/HKO-REPO/releases/download/6c95eed/tachiyomi-hko.eromevideos-v1.6.3.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106002",
-        "versionName": "1.6.2",
+        "versionCode": "106003",
+        "versionName": "1.6.3",
         "contentWarning": "CONTENT_WARNING_NSFW",
         "sources": [
           {
