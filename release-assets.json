@@ -12,11 +12,11 @@
   "eu.kanade.tachiyomi.extension.hko.eromevideos": {
     "apk": {
       "name": "tachiyomi-hko.eromevideos-v1.6.3-signed.apk",
-      "sha256": "66ded1c19e2803818a660384e0f63ac11e336a98c2c73b1b2199353a0593c11e"
+      "sha256": "7d3791b98b221de45bd335f86617d34e9ec3cff44c27c5f6eda15086acf40f4d"
     },
     "jar": {
       "name": "tachiyomi-hko.eromevideos-v1.6.3.jar",
-      "sha256": "8ffb3843aad32075fc9cabb68e2c93580602a5909784498a4960bc808e386145"
+      "sha256": "3afeee963553fbbef902fa049e1bc0854edaf0aa30a24e36a8cd4e55a02f18f1"
     }
   },
   "eu.kanade.tachiyomi.extension.hko.melapelacomics": {
