@@ -2,31 +2,21 @@
   "eu.kanade.tachiyomi.extension.hko.erome": {
     "apk": {
       "name": "tachiyomi-hko.erome-v1.6.1-signed.apk",
-      "sha256": "36ebd06958f713e26c5e4691014a05419a7d7f350e22cf0075b70dba12d631f5"
+      "sha256": "29edc8669da6ef03e1b299851f3dbe413b86a2a9715db1736bc56f5f23b3748f"
     },
     "jar": {
       "name": "tachiyomi-hko.erome-v1.6.1.jar",
-      "sha256": "e71db64796b535cfab943c8948d5b03dd88f1cd90937aae58cb09ad133b05ec6"
-    }
-  },
-  "eu.kanade.tachiyomi.extension.hko.eromevideos": {
-    "apk": {
-      "name": "tachiyomi-hko.eromevideos-v1.6.6-signed.apk",
-      "sha256": "e694ab8bd0a9dd575d8c847cc3c5704a6e2da9a2fa8975bd2432b56124b814a6"
-    },
-    "jar": {
-      "name": "tachiyomi-hko.eromevideos-v1.6.6.jar",
-      "sha256": "75c648f6bf647cb6e5989c820bd6453767c051bc3b27af12b53f9a1060376196"
+      "sha256": "015d77cc761c198e1e8a99891c8048565acbfba14ce5dbacb5df5b19f820fdce"
     }
   },
   "eu.kanade.tachiyomi.extension.hko.melapelacomics": {
     "apk": {
       "name": "tachiyomi-hko.melapelacomics-v1.6.5-signed.apk",
-      "sha256": "c880286c0a68e750be58463e13eb88703952f1ad3b0f3ab5e8805d9a0ca1198e"
+      "sha256": "6e32bd8f8dd5b8b6367608506dcf42065166e992a4bafb00147ca79ceffe83e7"
     },
     "jar": {
       "name": "tachiyomi-hko.melapelacomics-v1.6.5.jar",
-      "sha256": "6ddd7de6ee85abcd672082e6e0ba8519a3eb8612de2c969570b0fd1a1a3cdb8f"
+      "sha256": "7e1d88bd266c12cff372c98f994d569d8b39688e41072f194b5a2cab97deec7f"
     }
   },
   "eu.kanade.tachiyomi.extension.hko.rule34": {
@@ -36,7 +26,17 @@
     },
     "jar": {
       "name": "tachiyomi-hko.rule34-v1.6.2.jar",
-      "sha256": "aa4b746514d7df835f52a687f40ad31a149a1cf57242f136ab38f215cb90371b"
+      "sha256": "aac69d6cf13455d39a8fdc391cb5e491052ceb8aab98b9cbf65818df1c469c0e"
+    }
+  },
+  "eu.kanade.tachiyomi.extension.hko.sexkomix2": {
+    "apk": {
+      "name": "tachiyomi-hko.sexkomix2-v1.6.1-signed.apk",
+      "sha256": "c0b06bdacfff5109b7e77472da44afda638f57db452d399f7cf54e5c2b8e41ce"
+    },
+    "jar": {
+      "name": "tachiyomi-hko.sexkomix2-v1.6.1.jar",
+      "sha256": "27696677901b9b643fd8fe2dc8d4a85a9800655bc9288a0bdfb868dda3004e96"
     }
   },
   "eu.kanade.tachiyomi.extension.hko.vcp": {
@@ -46,17 +46,17 @@
     },
     "jar": {
       "name": "tachiyomi-hko.vcp-v1.6.3.jar",
-      "sha256": "ef7c54989c9dd1942be66008563c2826077530b13b96a64bbc7d2fcece6e09f3"
+      "sha256": "5bafd356afcd851ab46a5a74ad5c853e04862c4f51d5fec9b786bb512179814d"
     }
   },
   "eu.kanade.tachiyomi.extension.hko.vmp": {
     "apk": {
       "name": "tachiyomi-hko.vmp-v1.6.6-signed.apk",
-      "sha256": "90f04cec7df9cfd3a129b7dd6e5db4837d1c2e888b7e3f28ec027afc2285e901"
+      "sha256": "073d02e15312fc36fb73b27f5e9349843b09189f68444726378013be1f37fcbb"
     },
     "jar": {
       "name": "tachiyomi-hko.vmp-v1.6.6.jar",
-      "sha256": "3fb05ea14a01234f073ff92f7f65f3933ac2ad7aaf1533d6bb3e81fa968e106e"
+      "sha256": "1e4e5d0ce4f911b48912a30a33d869b6bb2e3878330093d43fc99172ae75ba63"
     }
   }
 }
