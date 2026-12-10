@@ -32,11 +32,11 @@
   "eu.kanade.tachiyomi.extension.hko.rule34": {
     "apk": {
       "name": "tachiyomi-hko.rule34-v1.6.2-signed.apk",
-      "sha256": "aead050b397dacffa39aca634972358ea8f9267684e725c229726b96bc79d498"
+      "sha256": "637153f35a19de1822e4e3bb85fb5fb26b579ee0dee3a203954bc456c159e698"
     },
     "jar": {
       "name": "tachiyomi-hko.rule34-v1.6.2.jar",
-      "sha256": "46493b0ab7dafaff3c35970ac906fa39ca0ba99152ea2f98ffb545b4a02da862"
+      "sha256": "aa4b746514d7df835f52a687f40ad31a149a1cf57242f136ab38f215cb90371b"
     }
   },
   "eu.kanade.tachiyomi.extension.hko.vcp": {

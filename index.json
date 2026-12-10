@@ -75,9 +75,9 @@
         "name": "Rule34",
         "packageName": "eu.kanade.tachiyomi.extension.hko.rule34",
         "resources": {
-          "apkUrl": "https://github.com/BlackHKO33/HKO-REPO/releases/download/c35b5f7/tachiyomi-hko.rule34-v1.6.2-signed.apk",
+          "apkUrl": "https://github.com/BlackHKO33/HKO-REPO/releases/download/7ccc319/tachiyomi-hko.rule34-v1.6.2-signed.apk",
           "iconUrl": "https://raw.githubusercontent.com/BlackHKO33/HKO-REPO/main/core/src/main/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/BlackHKO33/HKO-REPO/releases/download/b119eec/tachiyomi-hko.rule34-v1.6.2.jar"
+          "jarUrl": "https://github.com/BlackHKO33/HKO-REPO/releases/download/7ccc319/tachiyomi-hko.rule34-v1.6.2.jar"
         },
         "extensionLib": "1.6",
         "versionCode": "106002",
