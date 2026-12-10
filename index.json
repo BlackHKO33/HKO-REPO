@@ -75,19 +75,19 @@
         "name": "SexKomix2",
         "packageName": "eu.kanade.tachiyomi.extension.hko.sexkomix2",
         "resources": {
-          "apkUrl": "https://github.com/BlackHKO33/HKO-REPO/releases/download/e78afe3/tachiyomi-hko.sexkomix2-v1.6.1-signed.apk",
+          "apkUrl": "https://github.com/BlackHKO33/HKO-REPO/releases/download/e943545/tachiyomi-hko.sexkomix2-v1.6.2-signed.apk",
           "iconUrl": "https://raw.githubusercontent.com/BlackHKO33/HKO-REPO/main/core/src/main/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/BlackHKO33/HKO-REPO/releases/download/e78afe3/tachiyomi-hko.sexkomix2-v1.6.1.jar"
+          "jarUrl": "https://github.com/BlackHKO33/HKO-REPO/releases/download/e943545/tachiyomi-hko.sexkomix2-v1.6.2.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106001",
-        "versionName": "1.6.1",
+        "versionCode": "106002",
+        "versionName": "1.6.2",
         "contentWarning": "CONTENT_WARNING_NSFW",
         "sources": [
           {
             "id": "913000000008",
             "name": "SexKomix2",
-            "language": "pt",
+            "language": "es",
             "homeUrl": "https://sexkomix2.com"
           }
         ]
