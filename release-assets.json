@@ -42,11 +42,11 @@
   "eu.kanade.tachiyomi.extension.hko.vcp": {
     "apk": {
       "name": "tachiyomi-hko.vcp-v1.6.3-signed.apk",
-      "sha256": "535fa5a835834360bbea938adefdbf45fcfe933f45644df3815981c6ef8dbb20"
+      "sha256": "f58ffd7ca5e57a1c4fae1189f2796606a692b70627cb9e43b4ae3627e5dc07f7"
     },
     "jar": {
       "name": "tachiyomi-hko.vcp-v1.6.3.jar",
-      "sha256": "a1b619080acf8e0318833e5191d7d6729998deea7bf9bc33f400fc3179bdbb7d"
+      "sha256": "ef7c54989c9dd1942be66008563c2826077530b13b96a64bbc7d2fcece6e09f3"
     }
   },
   "eu.kanade.tachiyomi.extension.hko.vmp": {
