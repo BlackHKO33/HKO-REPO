@@ -32,11 +32,11 @@
   "eu.kanade.tachiyomi.extension.hko.sexkomix2": {
     "apk": {
       "name": "tachiyomi-hko.sexkomix2-v1.6.2-signed.apk",
-      "sha256": "e7a02784e69f002fba814ecd505c4152edc121000187ea61b41d88f5ebc2401a"
+      "sha256": "2bf0d7c0fd8b1cf0937eb2d9cc205fe3c102b70e71efa39b32f8cdc826207cd1"
     },
     "jar": {
       "name": "tachiyomi-hko.sexkomix2-v1.6.2.jar",
-      "sha256": "ec89761ebf9b9f68a027c7373e2966869177e7f21d0196de0280e399e8475b06"
+      "sha256": "bc6769863129f21953f63798880a979ec46682fb674b7d3cb3d465ed8d6229b0"
     }
   },
   "eu.kanade.tachiyomi.extension.hko.vcp": {
