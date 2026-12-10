@@ -75,9 +75,9 @@
         "name": "SexKomix2",
         "packageName": "eu.kanade.tachiyomi.extension.hko.sexkomix2",
         "resources": {
-          "apkUrl": "https://github.com/BlackHKO33/HKO-REPO/releases/download/e943545/tachiyomi-hko.sexkomix2-v1.6.2-signed.apk",
+          "apkUrl": "https://github.com/BlackHKO33/HKO-REPO/releases/download/507a142/tachiyomi-hko.sexkomix2-v1.6.2-signed.apk",
           "iconUrl": "https://raw.githubusercontent.com/BlackHKO33/HKO-REPO/main/core/src/main/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/BlackHKO33/HKO-REPO/releases/download/e943545/tachiyomi-hko.sexkomix2-v1.6.2.jar"
+          "jarUrl": "https://github.com/BlackHKO33/HKO-REPO/releases/download/507a142/tachiyomi-hko.sexkomix2-v1.6.2.jar"
         },
         "extensionLib": "1.6",
         "versionCode": "106002",
